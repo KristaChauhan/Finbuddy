@@ -1,4 +1,4 @@
-# FinBuddy Dashboard Web App
+# FinBuddy 
 
 **FinBuddy** is a modern, interactive financial dashboard web application built with **React**, **Tailwind CSS**, and **Vite**.  
 It helps users **track expenses, visualize spending insights, monitor goals, and manage rewards** with a clean and responsive interface.
